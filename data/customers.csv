@@ -1,0 +1,7 @@
+customer_id,name,email,age,country,salary
+1,John,john@gmail.com,25,USA,5000
+2,Alice,alice@gmail.com,29,India,7000
+3,Bob,bob@gmail,35,UK,8000
+4,David,david@gmail.com,-1,USA,9000
+5,Eva,eva@gmail.com,31,India,
+6,Mike,mike@gmail.com,45,Canada,10000
